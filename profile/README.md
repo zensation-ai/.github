@@ -54,4 +54,4 @@ The self-hosted AI OS ZenBrain was extracted from: 60 AI tools, multi-agent syst
 
 ---
 
-**Company:** [ZenSation Enterprise Solutions](https://zensation.ai/?utm_source=github&utm_medium=profil&utm_campaign=evergreen) · Kiel, Germany · **Code:** Apache 2.0 · **Records:** CC BY 4.0 / Apache 2.0
+**Company:** [ZenSation Research Lab](https://zensation.ai/?utm_source=github&utm_medium=profil&utm_campaign=evergreen) · Kiel, Germany · **Code:** Apache 2.0 · **Records:** CC BY 4.0 / Apache 2.0
